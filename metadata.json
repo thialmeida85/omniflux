@@ -1,0 +1,9 @@
+{
+  "name": "OmniFlow AI & CRM",
+  "description": "Plataforma Omnichannel High-End com IA integrada e CRM Kanban.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
